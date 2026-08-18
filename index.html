@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Para ti ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <audio id="musica" loop>
+        <source src="assets/musica.mp3.mp3" type="audio/mpeg">
+    </audio>
+
+
+    <div class="estrellas">
+
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+        <span>✦</span>
+        <span>✧</span>
+
+    </div>
+
+
+    <!-- PANTALLA 1 -->
+
+    <section id="inicio" class="pantalla activa">
+
+        <div class="contenido">
+
+            <p class="subtitulo">
+                UN PEQUEÑO REGALO
+            </p>
+
+            <h1>
+                Para vos mi amor ♡
+            </h1>
+
+            <p class="descripcion">
+                Hice un pequeño lugar para ti...
+            </p>
+
+
+            <div class="regalo" id="regalo">
+
+                <div class="tapa"></div>
+
+                <div class="caja"></div>
+
+                <div class="cinta"></div>
+
+            </div>
+
+
+            <button id="abrirBtn">
+                 ✦
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PANTALLA 2 -->
+
+    <section id="sorpresa" class="pantalla">
+
+        <div class="contenido">
+
+            <p class="subtitulo">
+                PARA TI
+            </p>
+
+            <div class="corazon">
+                ♡
+            </div>
+
+            <h2>
+                Sorpresa lindo ✦
+            </h2>
+
+            <p class="texto-sorpresa">
+                Hay algo más que quiero enseñarte...
+            </p>
+
+            <button id="continuarBtn">
+                Continuar ♡
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PANTALLA 3 -->
+
+    <section id="carta" class="pantalla">
+
+        <div class="carta-contenido">
+
+            <p class="subtitulo">
+                UN ÚLTIMO DETALLE
+            </p>
+
+            <h2>
+                Hice esto para ti ♡
+            </h2>
+
+            <p>
+                Preparé una pequeña carta.
+            </p>
+
+            <button id="cartaBtn">
+                Continuar ✦
+            </button>
+
+            <p class="nota">
+                Te amo.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- PANTALLA 4 -->
+
+    <section id="final" class="pantalla">
+
+        <div class="final-contenido">
+
+            <p class="subtitulo">
+                PARA TI
+            </p>
+
+
+            <div class="rin-marco">
+    <img
+        src="assets/rin.jpg"
+        alt="Rin"
+        style="width: 220px; height: 280px; object-fit: cover;"
+    >
+</div>
+
+
+            <h2>
+                Gracias por llegar a mi vida ♡
+            </h2>
+
+            <p>
+                Espero que este pequeño regalo
+               espero te saque una sonrisa.
+            </p>
+
+        </div>
+        
+        <div class="carta">
+    <button onclick="document.getElementById('textoCarta').style.display = 'block'; this.style.display = 'none';">
+        💌 Leer la carta
+    </button>
+
+    <div id="textoCarta" style="display: none;">
+        <h2>Para ti 💗</h2>
+
+        <p>
+            Mi vida gracias por ser tan lindo conmigo, no sabes como agradezco 
+            tu llegada a mi vida, fuiste esa luz entre tanta oscuridad que me 
+            enseño que aun puedo ser amado, me encantas, te adoro, te amo,eres
+            el motivo de mis alegrias, eres mi motivo de seguir adelante, de ser
+            una mejor persona cada dia, desearia poder estar junto a ti cada dia,
+            poder darte todo lo que mereces. 
+            
+            Me gustaria que sepas que amo cada cosa de ti, yo para nada te veo
+            como una persona fea o mala, al contrario eres el mas lindo que conozco
+            te amo demasiado, amo como eres conmigo, como me tratas, me encanta 
+            que cada dia pueda descrubir mas cosas sobre ti, podria pasar toda 
+            mi vida solamente escuchandote y me encantaria, simplemente 
+            me gustarias que te veo como la persona con la que quiero mi vida, 
+            me encantaria construir un futuro contigo amor y espero que lo logremos. 
+        </p>
+
+        <p>
+            Felices 16 mi amor, deseo que hoy la pases muy bien y poder felicitarte
+             muchas mas ocasiones, pasar demasiados momentos juntos y
+              tener experiencias inolvidables.
+
+              Apesar de que hace poco tiempo somos pareja te haz ganado mi corazon 
+              y mi cariño y queria darte un regalo mucho mas especial, 
+              se que no es mucho amor, o talvez se vea asi, pero yo eh echo este 
+              sitio web desde cero para ti, la cancion, las imagenes, el color, 
+              las animaciones, en todo momento pense si te gustaria y espero que si...
+
+              Se que esto no es nada a comparacion de lo que tu mereces, prometo esforzarme 
+              mucho mas amor, para conseguir tu felicidad siempre, te amo mucho amorcito 
+              y felicidades.
+        </p>
+    </div>
+</div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
